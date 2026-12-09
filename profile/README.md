@@ -55,7 +55,6 @@ Free, public building blocks — the same templates we use with customers and in
 
 | Repository | What it is |
 | --- | --- |
-| [**armory**](https://github.com/quiverstone/armory) | Ready-to-use CloudFormation templates, SCPs/RCPs, and scripts for AWS foundations — IAM, Organizations, Config, Control Tower, VPC, billing, and more. |
 | [**assets**](https://github.com/quiverstone/assets) | The Quiverstone **role catalog**: Inventory and Access roles for Browser Session, Direct, and Chained access, for single accounts or org-wide via StackSets. |
 | [**docs**](https://github.com/quiverstone/docs) | Source for [docs.quiverstone.io](https://docs.quiverstone.io). Spot a gap? PRs welcome. |
 
